@@ -2475,16 +2475,16 @@
         },
         {
             "name": "league/commonmark",
-            "version": "2.10.14",
+            "version": "2.10.15",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/commonmark.git",
-                "reference": "c71371e7c54f5b3c2b935d729ed0f61f3a74ea39"
+                "reference": "6834fd5fd833f721fdfe2786b91a06516a47acd9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/c71371e7c54f5b3c2b935d729ed0f61f3a74ea39",
-                "reference": "c71371e7c54f5b3c2b935d729ed0f61f3a74ea39",
+                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/6834fd5fd833f721fdfe2786b91a06516a47acd9",
+                "reference": "6834fd5fd833f721fdfe2786b91a06516a47acd9",
                 "shasum": ""
             },
             "require": {
@@ -2574,8 +2574,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-17T13:36:52+00:00",
-            "published-time": "2026-12-17T13:42:52+00:00"
+            "time": "2026-12-18T04:09:16+00:00",
+            "published-time": "2026-12-18T04:16:28+00:00"
         },
         {
             "name": "league/config",
@@ -11817,16 +11817,16 @@
         },
         {
             "name": "spatie/backtrace",
-            "version": "1.8.3",
+            "version": "1.8.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/spatie/backtrace.git",
-                "reference": "61e6b43927ca220b0ca0b89a1980678bbc9cffde"
+                "reference": "ca71ece4ae217851bbd6fe8c455954b23ed7457b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/spatie/backtrace/zipball/61e6b43927ca220b0ca0b89a1980678bbc9cffde",
-                "reference": "61e6b43927ca220b0ca0b89a1980678bbc9cffde",
+                "url": "https://api.github.com/repos/spatie/backtrace/zipball/ca71ece4ae217851bbd6fe8c455954b23ed7457b",
+                "reference": "ca71ece4ae217851bbd6fe8c455954b23ed7457b",
                 "shasum": ""
             },
             "require": {
@@ -11865,7 +11865,7 @@
             ],
             "support": {
                 "issues": "https://github.com/spatie/backtrace/issues",
-                "source": "https://github.com/spatie/backtrace/tree/1.8.3"
+                "source": "https://github.com/spatie/backtrace/tree/1.8.4"
             },
             "funding": [
                 {
@@ -11877,8 +11877,8 @@
                     "type": "other"
                 }
             ],
-            "time": "2026-12-16T10:40:57+00:00",
-            "published-time": "2026-12-16T10:43:47+00:00"
+            "time": "2026-12-18T09:52:35+00:00",
+            "published-time": "2026-12-18T09:59:48+00:00"
         },
         {
             "name": "spatie/error-solutions",
